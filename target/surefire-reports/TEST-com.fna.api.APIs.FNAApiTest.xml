@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.fna.api.APIs.FNAApiTest" time="3.484" tests="2" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/macbook/Documents/API FNA/target/test-classes:/Users/macbook/Documents/API FNA/target/classes:/Users/macbook/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/macbook/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/macbook/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/macbook/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/macbook/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/macbook/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/macbook/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/macbook/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/macbook/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/macbook/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.0/jackson-databind-2.16.0.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.0/jackson-annotations-2.16.0.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.0/jackson-core-2.16.0.jar:/Users/macbook/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/macbook/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/macbook/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:/Users/macbook/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/macbook/.m2/repository/net/minidev/json-smart/2.5.0/json-smart-2.5.0.jar:/Users/macbook/.m2/repository/net/minidev/accessors-smart/2.5.0/accessors-smart-2.5.0.jar:/Users/macbook/.m2/repository/org/ow2/asm/asm/9.3/asm-9.3.jar:/Users/macbook/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/macbook/.m2/repository/com/opencsv/opencsv/5.5.2/opencsv-5.5.2.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-text/1.9/commons-text-1.9.jar:/Users/macbook/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar:/Users/macbook/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/macbook/.m2/repository/org/testng/testng/7.4.0/testng-7.4.0.jar:/Users/macbook/.m2/repository/com/beust/jcommander/1.78/jcommander-1.78.jar:/Users/macbook/.m2/repository/org/webjars/jquery/3.5.1/jquery-3.5.1.jar:/Users/macbook/.m2/repository/com/typesafe/config/1.4.3/config-1.4.3.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-rest-assured/2.27.0/allure-rest-assured-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-attachments/2.27.0/allure-attachments-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-java-commons/2.27.0/allure-java-commons-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-model/2.27.0/allure-model-2.27.0.jar:/Users/macbook/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/Users/macbook/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/macbook/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/macbook/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:/Users/macbook/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/macbook/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/macbook/.m2/repository/net/bytebuddy/byte-buddy/1.14.11/byte-buddy-1.14.11.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.16.0/jackson-datatype-jsr310-2.16.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-junit5/2.27.0/allure-junit5-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-junit-platform/2.27.0/allure-junit-platform-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-test-filter/2.27.0/allure-test-filter-2.27.0.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Ho_Chi_Minh"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="VN"/>
+    <property name="sun.boot.library.path" value="/usr/local/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/macbook/Documents/API FNA/target/surefire/surefirebooter-20251001132856697_3.jar /Users/macbook/Documents/API FNA/target/surefire 2025-10-01T13-28-56_605-jvmRun1 surefire-20251001132856697_1tmp surefire_0-20251001132856697_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/macbook/Documents/API FNA/target/test-classes:/Users/macbook/Documents/API FNA/target/classes:/Users/macbook/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/macbook/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/macbook/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/macbook/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/macbook/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/macbook/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/macbook/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/macbook/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/macbook/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/macbook/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/Users/macbook/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/Users/macbook/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.16.0/jackson-databind-2.16.0.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.16.0/jackson-annotations-2.16.0.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.16.0/jackson-core-2.16.0.jar:/Users/macbook/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/Users/macbook/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/Users/macbook/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:/Users/macbook/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/Users/macbook/.m2/repository/net/minidev/json-smart/2.5.0/json-smart-2.5.0.jar:/Users/macbook/.m2/repository/net/minidev/accessors-smart/2.5.0/accessors-smart-2.5.0.jar:/Users/macbook/.m2/repository/org/ow2/asm/asm/9.3/asm-9.3.jar:/Users/macbook/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/macbook/.m2/repository/com/opencsv/opencsv/5.5.2/opencsv-5.5.2.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-text/1.9/commons-text-1.9.jar:/Users/macbook/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar:/Users/macbook/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/Users/macbook/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/macbook/.m2/repository/org/testng/testng/7.4.0/testng-7.4.0.jar:/Users/macbook/.m2/repository/com/beust/jcommander/1.78/jcommander-1.78.jar:/Users/macbook/.m2/repository/org/webjars/jquery/3.5.1/jquery-3.5.1.jar:/Users/macbook/.m2/repository/com/typesafe/config/1.4.3/config-1.4.3.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-rest-assured/2.27.0/allure-rest-assured-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-attachments/2.27.0/allure-attachments-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-java-commons/2.27.0/allure-java-commons-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-model/2.27.0/allure-model-2.27.0.jar:/Users/macbook/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar:/Users/macbook/.m2/repository/com/github/javafaker/javafaker/1.0.2/javafaker-1.0.2.jar:/Users/macbook/.m2/repository/com/github/mifmif/generex/1.0.2/generex-1.0.2.jar:/Users/macbook/.m2/repository/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar:/Users/macbook/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/Users/macbook/.m2/repository/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar:/Users/macbook/.m2/repository/net/bytebuddy/byte-buddy/1.14.11/byte-buddy-1.14.11.jar:/Users/macbook/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.16.0/jackson-datatype-jsr310-2.16.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-junit5/2.27.0/allure-junit5-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-junit-platform/2.27.0/allure-junit-platform-2.27.0.jar:/Users/macbook/.m2/repository/io/qameta/allure/allure-test-filter/2.27.0/allure-test-filter-2.27.0.jar:/Users/macbook/.m2/repository/org/junit/platform/junit-platform-launcher/1.9.2/junit-platform-launcher-1.9.2.jar:"/>
+    <property name="allure.results.directory" value="/Users/macbook/Documents/API FNA/target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/macbook"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/usr/local/Cellar/openjdk/23.0.2/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/macbook/Documents/API FNA"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/macbook/Documents/API FNA/target/surefire/surefirebooter-20251001132856697_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.2"/>
+    <property name="user.name" value="macbook"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="15.4.1"/>
+    <property name="api.token" value="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyXzAxSzJLOU1IOUNESEswQlgxRlIwVFNYUzhIIiwib3JnYW5pemF0aW9ucyI6WyJvcmdfMDFLNVQ4UjdFMTZWQllWRk1FMTc3QUpBR00iLCJvcmdfMDFLMkpSOUhZNEZEUjY3WVdOOTVFVlJYUTMiLCJvcmdfMDFLMkpTQTNHU0pNNDBYQUZBQ0tUWlkzNUEiXSwib3JnYW5pemF0aW9uX3JvbGVzIjp7Im9yZ18wMUs1VDhSN0UxNlZCWVZGTUUxNzdBSkFHTSI6WyJhZG1pbiJdLCJvcmdfMDFLMkpSOUhZNEZEUjY3WVdOOTVFVlJYUTMiOlsiYWRtaW4iXSwib3JnXzAxSzJKU0EzR1NKTTQwWEFGQUNLVFpZMzVBIjpbImFkbWluIl19LCJleHAiOjE3NTkzODY0OTcsImlhdCI6MTc1OTMwMDA5N30.PMb6OvL7fqgNPAlKz-BxkzjhwWu9sgvOuQybI-_vUIM"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/macbook/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/t5/9497ly613ydgpppqlqnb1snr0000gn/T/"/>
+    <property name="java.version" value="23.0.2"/>
+    <property name="user.dir" value="/Users/macbook/Documents/API FNA"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/macbook/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="23.0.2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="testExtractedFinancialDataComparisonAlexJamie" classname="com.fna.api.APIs.FNAApiTest" time="2.364">
+    <failure message="Financial data mismatches found for case 54: &#10;✅ Field [#1] → expected: Alex, actual: Alex&#10;✅ Field [#2] → expected: 42, actual: 42&#10;❌ Field [#3] → expected: o1, actual: o2&#10;✅ Field [#4] → expected: o1, actual: o1&#10;✅ Field [#5] → expected: Software Engineer, actual: Software Engineer&#10;✅ Field [#6] → expected: Jamie, actual: Jamie&#10;✅ Field [#7] → expected: 40, actual: 40&#10;❌ Field [#8] → expected: o1, actual: o2&#10;✅ Field [#9] → expected: Marketing Consultant, actual: Marketing Consultant&#10;❌ Field [#12] → expected: 1, actual: null&#10;❌ Field [#14] → expected: 1, actual: null&#10;✅ Field [#17] → expected: 1, actual: 1&#10;✅ Field [#19] → expected: null, actual: null&#10;✅ Field [#20] → expected: 60, actual: 60&#10;✅ Field [#21] → expected: 7500, actual: 7500&#10;✅ Field [#22] → expected: 2, actual: 2&#10;❌ Field [#23] → expected: 9, actual: Child 1, 9&#10;❌ Field [#24] → expected: 6, actual: Child 2, 6&#10;✅ Field [#25] → expected: null, actual: null&#10;✅ Field [#26] → expected: null, actual: null&#10;✅ Field [#27] → expected: null, actual: null&#10;✅ Field [#28] → expected: null, actual: null&#10;✅ Field [#29] → expected: null, actual: null&#10;✅ Field [#30] → expected: null, actual: null&#10;✅ Field [#31] → expected: null, actual: null&#10;✅ Field [#32] → expected: o1, actual: o1&#10;✅ Field [#33] → expected: 1, actual: 1&#10;✅ Field [#34] → expected: 500000, actual: 500000&#10;✅ Field [#35] → expected: o1, actual: o1&#10;✅ Field [#36] → expected: null, actual: null&#10;✅ Field [#37] → expected: null, actual: null&#10;✅ Field [#38] → expected: null, actual: null&#10;✅ Field [#39] → expected: null, actual: null&#10;✅ Field [#40] → expected: null, actual: null&#10;✅ Field [#41] → expected: null, actual: null&#10;✅ Field [#42] → expected: null, actual: null&#10;✅ Field [#43] → expected: o2, actual: o2&#10;✅ Field [#44] → expected: null, actual: null&#10;✅ Field [#45] → expected: null, actual: null&#10;✅ Field [#46] → expected: null, actual: null&#10;✅ Field [#47] → expected: null, actual: null&#10;✅ Field [#48] → expected: null, actual: null&#10;✅ Field [#49] → expected: null, actual: null&#10;✅ Field [#50] → expected: null, actual: null&#10;✅ Field [#51] → expected: null, actual: null&#10;✅ Field [#52] → expected: null, actual: null&#10;✅ Field [#53] → expected: null, actual: null&#10;✅ Field [#54] → expected: 410000, actual: 410000&#10;✅ Field [#60] → expected: 320000, actual: 320000&#10;✅ Field [#63] → expected: 55000, actual: 55000&#10;✅ Field [#65] → expected: 40000, actual: 40000&#10;❌ Field [#76] → expected: o2, actual: null&#10;✅ Field [#79] → expected: 30000, actual: 30000&#10;✅ Field [#81] → expected: 25000, actual: 25000&#10;❌ Field [#98] → expected: 8900, actual: null&#10;❌ Field [#100] → expected: 0, actual: 11800&#10;✅ Field [#102] → expected: 170000, actual: 170000&#10;❌ Field [#103] → expected: 0, actual: 5416&#10;✅ Field [#105] → expected: 65000, actual: 65000&#10;✅ Field [#130] → expected: null, actual: null&#10;❌ Field [#131] → expected: o2, actual: null&#10;❌ Field [#132] → expected: o2, actual: null&#10;✅ Field [#133] → expected: null, actual: null&#10;✅ Field [#134] → expected: null, actual: null&#10;❌ Field [#135] → expected: o2, actual: null&#10;❌ Field [#136] → expected: o1, actual: null&#10;✅ Field [#137] → expected: null, actual: null&#10;✅ Field [#138] → expected: null, actual: null&#10;✅ Field [#140] → expected: null, actual: null&#10;✅ Field [#141] → expected: null, actual: null&#10;✅ Field [#142] → expected: null, actual: null&#10;✅ Field [#146] → expected: null, actual: null&#10;✅ Field [#147] → expected: null, actual: null&#10;✅ Field [#148] → expected: null, actual: null&#10;✅ Field [#149] → expected: null, actual: null&#10;✅ Field [#150] → expected: null, actual: null&#10;✅ Field [#151] → expected: null, actual: null&#10;✅ Field [#152] → expected: null, actual: null&#10;✅ Field [#153] → expected: null, actual: null&#10;✅ Field [#154] → expected: null, actual: null&#10;✅ Field [#155] → expected: null, actual: null&#10;✅ Field [#156] → expected: null, actual: null&#10;✅ Field [#157] → expected: null, actual: null&#10;✅ Field [#158] → expected: null, actual: null&#10;✅ Field [#159] → expected: null, actual: null&#10;✅ Field [#160] → expected: null, actual: null&#10;✅ Field [#161] → expected: null, actual: null&#10;✅ Field [#162] → expected: null, actual: null&#10;✅ Field [#163] → expected: null, actual: null&#10;✅ Field [#164] → expected: null, actual: null&#10;✅ Field [#165] → expected: null, actual: null&#10;✅ Field [#129] → expected: null, actual: null&#10;✅ Field [#106] → expected: null, actual: null&#10;✅ Field [#107] → expected: null, actual: null&#10;✅ Field [#108] → expected: null, actual: null&#10;✅ Field [#109] → expected: null, actual: null&#10;✅ Field [#110] → expected: null, actual: null&#10;✅ Field [#111] → expected: null, actual: null&#10;✅ Field [#112] → expected: null, actual: null&#10;✅ Field [#113] → expected: null, actual: null&#10;✅ Field [#114] → expected: null, actual: null&#10;✅ Field [#115] → expected: null, actual: null&#10;✅ Field [#116] → expected: null, actual: null&#10;✅ Field [#117] → expected: null, actual: null&#10;✅ Field [#118] → expected: null, actual: null&#10;✅ Field [#119] → expected: null, actual: null&#10;✅ Field [#120] → expected: null, actual: null&#10;✅ Field [#121] → expected: null, actual: null&#10;✅ Field [#122] → expected: null, actual: null&#10;✅ Field [#123] → expected: null, actual: null&#10;✅ Field [#124] → expected: null, actual: null&#10;✅ Field [#125] → expected: null, actual: null&#10;✅ Field [#126] → expected: null, actual: null&#10;✅ Field [#127] → expected: null, actual: null&#10;✅ Field [#128] → expected: null, actual: null&#10;✅ Field [#166] → expected: null, actual: null ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+Financial data mismatches found for case 54: 
+✅ Field [#1] → expected: Alex, actual: Alex
+✅ Field [#2] → expected: 42, actual: 42
+❌ Field [#3] → expected: o1, actual: o2
+✅ Field [#4] → expected: o1, actual: o1
+✅ Field [#5] → expected: Software Engineer, actual: Software Engineer
+✅ Field [#6] → expected: Jamie, actual: Jamie
+✅ Field [#7] → expected: 40, actual: 40
+❌ Field [#8] → expected: o1, actual: o2
+✅ Field [#9] → expected: Marketing Consultant, actual: Marketing Consultant
+❌ Field [#12] → expected: 1, actual: null
+❌ Field [#14] → expected: 1, actual: null
+✅ Field [#17] → expected: 1, actual: 1
+✅ Field [#19] → expected: null, actual: null
+✅ Field [#20] → expected: 60, actual: 60
+✅ Field [#21] → expected: 7500, actual: 7500
+✅ Field [#22] → expected: 2, actual: 2
+❌ Field [#23] → expected: 9, actual: Child 1, 9
+❌ Field [#24] → expected: 6, actual: Child 2, 6
+✅ Field [#25] → expected: null, actual: null
+✅ Field [#26] → expected: null, actual: null
+✅ Field [#27] → expected: null, actual: null
+✅ Field [#28] → expected: null, actual: null
+✅ Field [#29] → expected: null, actual: null
+✅ Field [#30] → expected: null, actual: null
+✅ Field [#31] → expected: null, actual: null
+✅ Field [#32] → expected: o1, actual: o1
+✅ Field [#33] → expected: 1, actual: 1
+✅ Field [#34] → expected: 500000, actual: 500000
+✅ Field [#35] → expected: o1, actual: o1
+✅ Field [#36] → expected: null, actual: null
+✅ Field [#37] → expected: null, actual: null
+✅ Field [#38] → expected: null, actual: null
+✅ Field [#39] → expected: null, actual: null
+✅ Field [#40] → expected: null, actual: null
+✅ Field [#41] → expected: null, actual: null
+✅ Field [#42] → expected: null, actual: null
+✅ Field [#43] → expected: o2, actual: o2
+✅ Field [#44] → expected: null, actual: null
+✅ Field [#45] → expected: null, actual: null
+✅ Field [#46] → expected: null, actual: null
+✅ Field [#47] → expected: null, actual: null
+✅ Field [#48] → expected: null, actual: null
+✅ Field [#49] → expected: null, actual: null
+✅ Field [#50] → expected: null, actual: null
+✅ Field [#51] → expected: null, actual: null
+✅ Field [#52] → expected: null, actual: null
+✅ Field [#53] → expected: null, actual: null
+✅ Field [#54] → expected: 410000, actual: 410000
+✅ Field [#60] → expected: 320000, actual: 320000
+✅ Field [#63] → expected: 55000, actual: 55000
+✅ Field [#65] → expected: 40000, actual: 40000
+❌ Field [#76] → expected: o2, actual: null
+✅ Field [#79] → expected: 30000, actual: 30000
+✅ Field [#81] → expected: 25000, actual: 25000
+❌ Field [#98] → expected: 8900, actual: null
+❌ Field [#100] → expected: 0, actual: 11800
+✅ Field [#102] → expected: 170000, actual: 170000
+❌ Field [#103] → expected: 0, actual: 5416
+✅ Field [#105] → expected: 65000, actual: 65000
+✅ Field [#130] → expected: null, actual: null
+❌ Field [#131] → expected: o2, actual: null
+❌ Field [#132] → expected: o2, actual: null
+✅ Field [#133] → expected: null, actual: null
+✅ Field [#134] → expected: null, actual: null
+❌ Field [#135] → expected: o2, actual: null
+❌ Field [#136] → expected: o1, actual: null
+✅ Field [#137] → expected: null, actual: null
+✅ Field [#138] → expected: null, actual: null
+✅ Field [#140] → expected: null, actual: null
+✅ Field [#141] → expected: null, actual: null
+✅ Field [#142] → expected: null, actual: null
+✅ Field [#146] → expected: null, actual: null
+✅ Field [#147] → expected: null, actual: null
+✅ Field [#148] → expected: null, actual: null
+✅ Field [#149] → expected: null, actual: null
+✅ Field [#150] → expected: null, actual: null
+✅ Field [#151] → expected: null, actual: null
+✅ Field [#152] → expected: null, actual: null
+✅ Field [#153] → expected: null, actual: null
+✅ Field [#154] → expected: null, actual: null
+✅ Field [#155] → expected: null, actual: null
+✅ Field [#156] → expected: null, actual: null
+✅ Field [#157] → expected: null, actual: null
+✅ Field [#158] → expected: null, actual: null
+✅ Field [#159] → expected: null, actual: null
+✅ Field [#160] → expected: null, actual: null
+✅ Field [#161] → expected: null, actual: null
+✅ Field [#162] → expected: null, actual: null
+✅ Field [#163] → expected: null, actual: null
+✅ Field [#164] → expected: null, actual: null
+✅ Field [#165] → expected: null, actual: null
+✅ Field [#129] → expected: null, actual: null
+✅ Field [#106] → expected: null, actual: null
+✅ Field [#107] → expected: null, actual: null
+✅ Field [#108] → expected: null, actual: null
+✅ Field [#109] → expected: null, actual: null
+✅ Field [#110] → expected: null, actual: null
+✅ Field [#111] → expected: null, actual: null
+✅ Field [#112] → expected: null, actual: null
+✅ Field [#113] → expected: null, actual: null
+✅ Field [#114] → expected: null, actual: null
+✅ Field [#115] → expected: null, actual: null
+✅ Field [#116] → expected: null, actual: null
+✅ Field [#117] → expected: null, actual: null
+✅ Field [#118] → expected: null, actual: null
+✅ Field [#119] → expected: null, actual: null
+✅ Field [#120] → expected: null, actual: null
+✅ Field [#121] → expected: null, actual: null
+✅ Field [#122] → expected: null, actual: null
+✅ Field [#123] → expected: null, actual: null
+✅ Field [#124] → expected: null, actual: null
+✅ Field [#125] → expected: null, actual: null
+✅ Field [#126] → expected: null, actual: null
+✅ Field [#127] → expected: null, actual: null
+✅ Field [#128] → expected: null, actual: null
+✅ Field [#166] → expected: null, actual: null ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.fna.api.APIs.FNAApiTest.testExtractedFinancialDataComparisonAlexJamie(FNAApiTest.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:147)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:127)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:55)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:102)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:54)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:86)
+	at org.junit.platform.launcher.core.DefaultLauncherSession$DelegatingLauncher.execute(DefaultLauncherSession.java:86)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testExtractedFinancialDataComparisonPriyaRohan" classname="com.fna.api.APIs.FNAApiTest" time="0.227">
+    <failure message="Financial data mismatches found for case 59: &#10;✅ Field [#1] → expected: Priya, actual: Priya&#10;✅ Field [#2] → expected: null, actual: null&#10;❌ Field [#3] → expected: o1, actual: o2&#10;✅ Field [#4] → expected: o3, actual: o3&#10;✅ Field [#5] → expected: Agency Owner, actual: Agency Owner&#10;✅ Field [#6] → expected: Rohan, actual: Rohan&#10;✅ Field [#7] → expected: null, actual: null&#10;✅ Field [#8] → expected: o2, actual: o2&#10;✅ Field [#9] → expected: Freelancer, actual: Freelancer&#10;❌ Field [#10] → expected: 1, actual: 0&#10;✅ Field [#11] → expected: 0, actual: 0&#10;❌ Field [#12] → expected: 1, actual: 0&#10;✅ Field [#13] → expected: 0, actual: 0&#10;✅ Field [#14] → expected: 0, actual: 0&#10;❌ Field [#15] → expected: 1, actual: 0&#10;✅ Field [#16] → expected: 0, actual: 0&#10;❌ Field [#17] → expected: 1, actual: 0&#10;✅ Field [#18] → expected: 0, actual: 0&#10;❌ Field [#19] → expected: null, actual: Grow the agency to $2 million revenue and eventually sell in about ten years&#10;❌ Field [#20] → expected: 58, actual: null&#10;❌ Field [#21] → expected: 10000, actual: null&#10;✅ Field [#22] → expected: 1, actual: 1&#10;❌ Field [#23] → expected: 5, actual: Daughter, 5&#10;✅ Field [#24] → expected: null, actual: null&#10;✅ Field [#25] → expected: null, actual: null&#10;✅ Field [#26] → expected: null, actual: null&#10;✅ Field [#27] → expected: null, actual: null&#10;✅ Field [#28] → expected: null, actual: null&#10;✅ Field [#29] → expected: null, actual: null&#10;✅ Field [#30] → expected: null, actual: null&#10;✅ Field [#31] → expected: null, actual: null&#10;✅ Field [#32] → expected: o1, actual: o1&#10;✅ Field [#33] → expected: 1, actual: 1&#10;✅ Field [#34] → expected: 500000, actual: 500000&#10;✅ Field [#35] → expected: o1, actual: o1&#10;✅ Field [#36] → expected: null, actual: null&#10;✅ Field [#37] → expected: null, actual: null&#10;✅ Field [#38] → expected: null, actual: null&#10;✅ Field [#39] → expected: null, actual: null&#10;✅ Field [#40] → expected: null, actual: null&#10;✅ Field [#41] → expected: null, actual: null&#10;✅ Field [#42] → expected: null, actual: null&#10;✅ Field [#43] → expected: o1, actual: o1&#10;✅ Field [#44] → expected: 1, actual: 1&#10;✅ Field [#45] → expected: 500000, actual: 500000&#10;✅ Field [#46] → expected: o1, actual: o1&#10;✅ Field [#47] → expected: null, actual: null&#10;✅ Field [#48] → expected: null, actual: null&#10;✅ Field [#49] → expected: null, actual: null&#10;✅ Field [#50] → expected: null, actual: null&#10;✅ Field [#51] → expected: null, actual: null&#10;✅ Field [#52] → expected: null, actual: null&#10;✅ Field [#53] → expected: null, actual: null&#10;✅ Field [#54] → expected: 520000, actual: 520000&#10;❌ Field [#56] → expected: 30000, actual: null&#10;✅ Field [#63] → expected: 120000, actual: 120000&#10;✅ Field [#68] → expected: 90000, actual: 90000&#10;❌ Field [#76] → expected: o2, actual: null&#10;❌ Field [#79] → expected: 40000, actual: null&#10;✅ Field [#81] → expected: 60000, actual: 60000&#10;❌ Field [#98] → expected: 10000, actual: null&#10;❌ Field [#100] → expected: 90000, actual: 14000&#10;❌ Field [#102] → expected: 0, actual: 1200000&#10;❌ Field [#103] → expected: 14000, actual: null&#10;❌ Field [#105] → expected: 0, actual: 95000&#10;✅ Field [#130] → expected: null, actual: null&#10;❌ Field [#131] → expected: o2, actual: null&#10;❌ Field [#132] → expected: o2, actual: null&#10;✅ Field [#133] → expected: null, actual: null&#10;✅ Field [#134] → expected: null, actual: null&#10;❌ Field [#135] → expected: o2, actual: null&#10;❌ Field [#136] → expected: o1, actual: null&#10;✅ Field [#137] → expected: null, actual: null&#10;✅ Field [#138] → expected: null, actual: null&#10;✅ Field [#140] → expected: null, actual: null&#10;✅ Field [#141] → expected: null, actual: null&#10;✅ Field [#142] → expected: null, actual: null&#10;✅ Field [#146] → expected: null, actual: null&#10;✅ Field [#147] → expected: null, actual: null&#10;✅ Field [#148] → expected: null, actual: null&#10;✅ Field [#149] → expected: null, actual: null&#10;✅ Field [#150] → expected: null, actual: null&#10;✅ Field [#151] → expected: null, actual: null&#10;✅ Field [#152] → expected: null, actual: null&#10;✅ Field [#153] → expected: null, actual: null&#10;✅ Field [#154] → expected: null, actual: null&#10;✅ Field [#155] → expected: null, actual: null&#10;✅ Field [#156] → expected: null, actual: null&#10;✅ Field [#157] → expected: null, actual: null&#10;✅ Field [#158] → expected: null, actual: null&#10;✅ Field [#159] → expected: null, actual: null&#10;✅ Field [#160] → expected: null, actual: null&#10;✅ Field [#161] → expected: null, actual: null&#10;✅ Field [#162] → expected: null, actual: null&#10;✅ Field [#163] → expected: null, actual: null&#10;✅ Field [#164] → expected: null, actual: null&#10;✅ Field [#165] → expected: null, actual: null&#10;✅ Field [#129] → expected: null, actual: null&#10;✅ Field [#106] → expected: null, actual: null&#10;✅ Field [#107] → expected: null, actual: null&#10;✅ Field [#108] → expected: null, actual: null&#10;✅ Field [#109] → expected: null, actual: null&#10;✅ Field [#110] → expected: null, actual: null&#10;✅ Field [#111] → expected: null, actual: null&#10;✅ Field [#112] → expected: null, actual: null&#10;✅ Field [#113] → expected: null, actual: null&#10;✅ Field [#114] → expected: null, actual: null&#10;✅ Field [#115] → expected: null, actual: null&#10;✅ Field [#116] → expected: null, actual: null&#10;✅ Field [#117] → expected: null, actual: null&#10;✅ Field [#118] → expected: null, actual: null&#10;✅ Field [#119] → expected: null, actual: null&#10;✅ Field [#120] → expected: null, actual: null&#10;✅ Field [#121] → expected: null, actual: null&#10;✅ Field [#122] → expected: null, actual: null&#10;✅ Field [#123] → expected: null, actual: null&#10;✅ Field [#124] → expected: null, actual: null&#10;✅ Field [#125] → expected: null, actual: null&#10;✅ Field [#126] → expected: null, actual: null&#10;✅ Field [#127] → expected: null, actual: null&#10;✅ Field [#128] → expected: null, actual: null&#10;✅ Field [#166] → expected: null, actual: null ==&gt; expected: &lt;true&gt; but was: &lt;false&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: 
+Financial data mismatches found for case 59: 
+✅ Field [#1] → expected: Priya, actual: Priya
+✅ Field [#2] → expected: null, actual: null
+❌ Field [#3] → expected: o1, actual: o2
+✅ Field [#4] → expected: o3, actual: o3
+✅ Field [#5] → expected: Agency Owner, actual: Agency Owner
+✅ Field [#6] → expected: Rohan, actual: Rohan
+✅ Field [#7] → expected: null, actual: null
+✅ Field [#8] → expected: o2, actual: o2
+✅ Field [#9] → expected: Freelancer, actual: Freelancer
+❌ Field [#10] → expected: 1, actual: 0
+✅ Field [#11] → expected: 0, actual: 0
+❌ Field [#12] → expected: 1, actual: 0
+✅ Field [#13] → expected: 0, actual: 0
+✅ Field [#14] → expected: 0, actual: 0
+❌ Field [#15] → expected: 1, actual: 0
+✅ Field [#16] → expected: 0, actual: 0
+❌ Field [#17] → expected: 1, actual: 0
+✅ Field [#18] → expected: 0, actual: 0
+❌ Field [#19] → expected: null, actual: Grow the agency to $2 million revenue and eventually sell in about ten years
+❌ Field [#20] → expected: 58, actual: null
+❌ Field [#21] → expected: 10000, actual: null
+✅ Field [#22] → expected: 1, actual: 1
+❌ Field [#23] → expected: 5, actual: Daughter, 5
+✅ Field [#24] → expected: null, actual: null
+✅ Field [#25] → expected: null, actual: null
+✅ Field [#26] → expected: null, actual: null
+✅ Field [#27] → expected: null, actual: null
+✅ Field [#28] → expected: null, actual: null
+✅ Field [#29] → expected: null, actual: null
+✅ Field [#30] → expected: null, actual: null
+✅ Field [#31] → expected: null, actual: null
+✅ Field [#32] → expected: o1, actual: o1
+✅ Field [#33] → expected: 1, actual: 1
+✅ Field [#34] → expected: 500000, actual: 500000
+✅ Field [#35] → expected: o1, actual: o1
+✅ Field [#36] → expected: null, actual: null
+✅ Field [#37] → expected: null, actual: null
+✅ Field [#38] → expected: null, actual: null
+✅ Field [#39] → expected: null, actual: null
+✅ Field [#40] → expected: null, actual: null
+✅ Field [#41] → expected: null, actual: null
+✅ Field [#42] → expected: null, actual: null
+✅ Field [#43] → expected: o1, actual: o1
+✅ Field [#44] → expected: 1, actual: 1
+✅ Field [#45] → expected: 500000, actual: 500000
+✅ Field [#46] → expected: o1, actual: o1
+✅ Field [#47] → expected: null, actual: null
+✅ Field [#48] → expected: null, actual: null
+✅ Field [#49] → expected: null, actual: null
+✅ Field [#50] → expected: null, actual: null
+✅ Field [#51] → expected: null, actual: null
+✅ Field [#52] → expected: null, actual: null
+✅ Field [#53] → expected: null, actual: null
+✅ Field [#54] → expected: 520000, actual: 520000
+❌ Field [#56] → expected: 30000, actual: null
+✅ Field [#63] → expected: 120000, actual: 120000
+✅ Field [#68] → expected: 90000, actual: 90000
+❌ Field [#76] → expected: o2, actual: null
+❌ Field [#79] → expected: 40000, actual: null
+✅ Field [#81] → expected: 60000, actual: 60000
+❌ Field [#98] → expected: 10000, actual: null
+❌ Field [#100] → expected: 90000, actual: 14000
+❌ Field [#102] → expected: 0, actual: 1200000
+❌ Field [#103] → expected: 14000, actual: null
+❌ Field [#105] → expected: 0, actual: 95000
+✅ Field [#130] → expected: null, actual: null
+❌ Field [#131] → expected: o2, actual: null
+❌ Field [#132] → expected: o2, actual: null
+✅ Field [#133] → expected: null, actual: null
+✅ Field [#134] → expected: null, actual: null
+❌ Field [#135] → expected: o2, actual: null
+❌ Field [#136] → expected: o1, actual: null
+✅ Field [#137] → expected: null, actual: null
+✅ Field [#138] → expected: null, actual: null
+✅ Field [#140] → expected: null, actual: null
+✅ Field [#141] → expected: null, actual: null
+✅ Field [#142] → expected: null, actual: null
+✅ Field [#146] → expected: null, actual: null
+✅ Field [#147] → expected: null, actual: null
+✅ Field [#148] → expected: null, actual: null
+✅ Field [#149] → expected: null, actual: null
+✅ Field [#150] → expected: null, actual: null
+✅ Field [#151] → expected: null, actual: null
+✅ Field [#152] → expected: null, actual: null
+✅ Field [#153] → expected: null, actual: null
+✅ Field [#154] → expected: null, actual: null
+✅ Field [#155] → expected: null, actual: null
+✅ Field [#156] → expected: null, actual: null
+✅ Field [#157] → expected: null, actual: null
+✅ Field [#158] → expected: null, actual: null
+✅ Field [#159] → expected: null, actual: null
+✅ Field [#160] → expected: null, actual: null
+✅ Field [#161] → expected: null, actual: null
+✅ Field [#162] → expected: null, actual: null
+✅ Field [#163] → expected: null, actual: null
+✅ Field [#164] → expected: null, actual: null
+✅ Field [#165] → expected: null, actual: null
+✅ Field [#129] → expected: null, actual: null
+✅ Field [#106] → expected: null, actual: null
+✅ Field [#107] → expected: null, actual: null
+✅ Field [#108] → expected: null, actual: null
+✅ Field [#109] → expected: null, actual: null
+✅ Field [#110] → expected: null, actual: null
+✅ Field [#111] → expected: null, actual: null
+✅ Field [#112] → expected: null, actual: null
+✅ Field [#113] → expected: null, actual: null
+✅ Field [#114] → expected: null, actual: null
+✅ Field [#115] → expected: null, actual: null
+✅ Field [#116] → expected: null, actual: null
+✅ Field [#117] → expected: null, actual: null
+✅ Field [#118] → expected: null, actual: null
+✅ Field [#119] → expected: null, actual: null
+✅ Field [#120] → expected: null, actual: null
+✅ Field [#121] → expected: null, actual: null
+✅ Field [#122] → expected: null, actual: null
+✅ Field [#123] → expected: null, actual: null
+✅ Field [#124] → expected: null, actual: null
+✅ Field [#125] → expected: null, actual: null
+✅ Field [#126] → expected: null, actual: null
+✅ Field [#127] → expected: null, actual: null
+✅ Field [#128] → expected: null, actual: null
+✅ Field [#166] → expected: null, actual: null ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at com.fna.api.APIs.FNAApiTest.testExtractedFinancialDataComparisonPriyaRohan(FNAApiTest.java:71)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:147)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:127)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:90)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:55)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:102)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:54)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:86)
+	at org.junit.platform.launcher.core.DefaultLauncherSession$DelegatingLauncher.execute(DefaultLauncherSession.java:86)
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]></failure>
+  </testcase>
+</testsuite>
